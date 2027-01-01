@@ -1,0 +1,29 @@
+{
+  "name": "소인수분해 마스터",
+  "short_name": "소인수분해",
+  "description": "소수 풍선을 쏴서 가운데 수를 소인수분해하는 사격 게임 · 세종수학체험센터",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#dfebf6",
+  "theme_color": "#dfebf6",
+  "categories": ["education", "games"],
+  "launch_handler": { "client_mode": ["focus-existing", "auto"] },
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screens/wide-1.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "초급: 84를 나누어 떨어지게 하는 소수를 쏴요" },
+    { "src": "screens/wide-2.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "고급: 우주에서 더 큰 수에 도전해요" },
+    { "src": "screens/wide-3.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "산탄총: 안 틀리고 세 번 맞히면 한 번에 여러 개를 터뜨려요" },
+    { "src": "screens/wide-4.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "보너스: 거대 합성수를 쏘면 소인수가 튀어나와요" },
+    { "src": "screens/narrow-1.jpg", "sizes": "450x800", "type": "image/jpeg", "form_factor": "narrow", "label": "휴대폰에서도 할 수 있어요" },
+    { "src": "screens/narrow-2.jpg", "sizes": "450x800", "type": "image/jpeg", "form_factor": "narrow", "label": "고급: 우주에서 더 큰 수에 도전해요" }
+  ]
+}
